@@ -2,7 +2,6 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://uwaterloo.ca/'>University of Waterloo</a>
 
 profile:
   align: right
