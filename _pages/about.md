@@ -15,9 +15,10 @@ social: true # includes social icons at the bottom of the page
 
 ---
 
-I am a third-year PhD student at the [Cheriton School of Computer Science](https://cs.uwaterloo.ca/) at the [University of Waterloo](https://uwaterloo.ca/), supervised by [Jimmy Lin](https://cs.uwaterloo.ca/~jimmylin/). Before starting my PhD, I completed a Bachelor’s in Computer Science at the University of Waterloo.
+I'm a [MATS Fellow](https://www.matsprogram.org/) working with [OpenAI's Safety team](https://www.matsprogram.org/stream/openai-11) and a fourth-year PhD student in Computer Science at the [University of Waterloo](https://uwaterloo.ca/), advised by [Jimmy Lin](https://cs.uwaterloo.ca/~jimmylin/).
 
-I work on the alignment, safety, privacy, and robustness of large language models and LLM-based agents, at the intersection of LLM safety/security and information retrieval. My goal is to make sure these systems safely serve the people who depend on them, especially when the stakes are high.
+I work on AI safety and alignment. I'm interested in developing training, evaluation, and oversight methods that remain reliable as AI capabilities scale.
 
-### Why This Matters
-People are increasingly leaning on LLMs and LLM-based agents to make decisions and take actions on their behalf. As these systems become more capable, more autonomous, and more deeply embedded in real workflows, their failures can cause real harm at scale. My research is on understanding these failures and reducing the harm they cause.
+My recent work includes [making reward models more robust to reward hacking](https://proceedings.mlr.press/v306/tamber26a.html) and [using human judgments to align AI agents with privacy norms](https://privacyalign.github.io/).
+
+My earlier research focused on adversarial robustness, language model faithfulness, and information retrieval.
