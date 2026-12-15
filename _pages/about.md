@@ -15,7 +15,7 @@ social: true # includes social icons at the bottom of the page
 
 ---
 
-I'm a [MATS Fellow](https://www.matsprogram.org/) working with [OpenAI's Safety team](https://www.matsprogram.org/stream/openai-11) and a fourth-year PhD student in Computer Science at the [University of Waterloo](https://uwaterloo.ca/), advised by [Jimmy Lin](https://cs.uwaterloo.ca/~jimmylin/).
+I'm a [MATS Fellow](https://www.matsprogram.org/) working with [OpenAI's Safety team](https://www.matsprogram.org/stream/openai-11) and a fourth-year PhD student in Computer Science at the [University of Waterloo](https://uwaterloo.ca/), advised by [Jimmy Lin](https://cs.uwaterloo.ca/~jimmylin/). I also completed my undergraduate degree in Computer Science at Waterloo.
 
 I work on AI safety and alignment. I'm interested in developing training, evaluation, and oversight methods that remain reliable as AI capabilities scale.
 
