@@ -20,4 +20,4 @@ I work on AI safety and alignment, with a current focus on the behavior of AI ag
 
 My recent work includes [making reward models more robust to reward hacking](https://proceedings.mlr.press/v306/tamber26a.html) and [aligning AI agents with human privacy norms](https://privacyalign.github.io/).
 
-My earlier research focused on adversarial robustness, language model faithfulness, and information retrieval.
+My earlier research focused on adversarial robustness, language model faithfulness, model stealing, and information retrieval.
